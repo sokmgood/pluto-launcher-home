@@ -1,0 +1,22 @@
+{
+  "header": {
+    "protocolVer": "v1.1.1",
+    "messageFlag": "NORMAL",
+    "payloadType": "JSON",
+    "functionID": "PhoneConfigInfoSet",
+    "sourceID": "0000000000000000",
+    "destinationID": "0000999900010002",
+    "transactionID": "ed4ec5cf-bae1-44b8-8c73-959d562bf74a",
+    "accessToken": "f61fc57b-5de5-4ba9-89be-521020979d72"
+  },
+  "data":{
+      "homeNo": "111111",
+      "uri": "192.168.0.1/uri",
+      "sipServerIP": "10.10.10.11",
+      "sipServerPort": "5060",
+      "expiry": "30",
+      "user": "user1",
+      "pwd": "1234",
+      "deviceName": "1"
+  }
+}

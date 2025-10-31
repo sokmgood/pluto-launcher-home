@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="75dp">
+
+        <androidx.appcompat.widget.AppCompatImageButton
+            android:id="@+id/volume_down"
+            android:layout_width="75dp"
+            android:layout_height="75dp"
+            android:src="@drawable/volume_down"
+            android:background="@android:color/transparent"/>
+
+        <FrameLayout
+            android:layout_width="530dp"
+            android:layout_height="75dp"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp"
+            android:background="@drawable/shape_rect_rounded_light">
+
+            <androidx.appcompat.widget.AppCompatSeekBar
+                android:id="@+id/volume_slider"
+                android:layout_width="480dp"
+                android:layout_height="75dp"
+                android:layout_gravity="center"
+                android:padding="28dp"
+                android:max="20"
+                android:progress="10"
+                android:splitTrack="false"
+                android:progressDrawable="@drawable/progress_background"
+                android:thumb="@drawable/vol_4_o_box" />
+        </FrameLayout>
+
+        <androidx.appcompat.widget.AppCompatImageButton
+            android:id="@+id/volume_up"
+            android:layout_width="75dp"
+            android:layout_height="75dp"
+            android:src="@drawable/setting_4_volume_2"
+            android:background="@android:color/transparent"/>
+    </LinearLayout>
+</layout>

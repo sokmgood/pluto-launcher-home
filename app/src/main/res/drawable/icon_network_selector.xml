@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Copyright (c) 2022 SJSOFT.CO,LTD. All rights reserved.
+  ~
+  ~ This source code is protected by Republic of Korea and International copyright laws.
+  ~ Reproduction and distribution of the source code without written permission of
+  ~ SJSOFT. CO, LTD. is prohibited.
+  ~
+  ~ 본 소스는 대한민국 저작권 법에 의해 보호를 받는 저작물 이므로
+  ~ SJSOFT. CO, LTD.의 허락 없이 무단 전재와 무단 복제를 엄금 합니다.
+  ~
+  -->
+
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_activated="true" android:drawable="@drawable/icon_ethernet_40px"/>
+    <item android:state_activated="false" android:drawable="@drawable/icon_ethernet_disconnect_40px"/>
+</selector>

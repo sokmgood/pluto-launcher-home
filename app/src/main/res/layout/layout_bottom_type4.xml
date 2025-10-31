@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Copyright (c) 2022-2024 PLUTO.CO,LTD. All rights reserved.
+  ~
+  ~ This source code is protected by Republic of Korea and International copyright laws.
+  ~ Reproduction and distribution of the source code without written permission of
+  ~ the person who wro is prohibited.
+  ~
+  ~ 본 소스는 대한민국 저작권 법에 의해 보호를 받는 저작물 이므로
+  ~ 저작권자의 허락 없이 무단 전재와 무단 복제를 엄금 합니다.
+  ~
+  -->
+
+
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    tools:layout_width="480dp">
+
+    <RelativeLayout
+        android:id="@+id/bottom_layout"
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="112dp"
+        android:background="@color/black_80p"
+        android:paddingStart="24dp"
+        android:paddingEnd="24dp"
+        android:layout_alignParentBottom="true"
+        tools:ignore="UselessParent">
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/cancel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:drawableStart="@drawable/icon_cancel_32px"
+            android:drawablePadding="4dp"
+            android:layout_marginTop="17dp"
+            android:textSize="20sp"
+            android:layout_alignParentTop="true"
+            android:layout_alignParentStart="true"
+            android:text="취소"/>
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/cancel"
+            android:layout_alignParentStart="true"
+            android:layout_marginTop="14dp"
+            android:drawableStart="@drawable/icon_manager_32px"
+            android:drawablePadding="4dp"
+            android:text="위로"
+            android:textSize="20sp" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/enter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="72dp"
+            android:layout_marginEnd="72dp"
+            android:drawablePadding="4dp"
+            android:layout_marginTop="17dp"
+            android:layout_centerHorizontal="true"
+            android:gravity="center"
+            android:drawableStart="@drawable/icon_enter_32px"
+            android:textSize="20sp"
+            android:text="저장"/>
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/bell"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/enter"
+            android:layout_centerHorizontal="true"
+            android:layout_marginStart="72dp"
+            android:layout_marginTop="14dp"
+            android:layout_marginEnd="72dp"
+            android:drawableStart="@drawable/icon_bell_32px"
+            android:drawablePadding="4dp"
+            android:gravity="center"
+            android:text="다음"
+            android:textSize="20sp" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/delete"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:drawableStart="@drawable/icon_key_32px"
+            android:drawablePadding="4dp"
+            android:layout_marginTop="17dp"
+            android:layout_alignParentEnd="true"
+            android:textSize="20sp"
+            android:text="삭제"/>
+
+    </RelativeLayout>
+</RelativeLayout>

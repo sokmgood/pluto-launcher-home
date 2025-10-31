@@ -1,0 +1,20 @@
+pluginManagement {
+    repositories {
+        gradlePluginPortal()
+        google()
+        mavenCentral()
+    }
+}
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+rootProject.name = "Pluto-Launcher"
+include ':app'
+include ':pluto-rtc-lib'
+include ':android-h323-stack'
+include ':android-pjsip2-stack'
+include ':feature-wallpad'

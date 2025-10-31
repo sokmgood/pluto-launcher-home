@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--
+  ~ Copyright (c) 2022-2024 PLUTO.CO,LTD. All rights reserved.
+  ~
+  ~ This source code is protected by Republic of Korea and International copyright laws.
+  ~ Reproduction and distribution of the source code without written permission of
+  ~ the person who wro is prohibited.
+  ~
+  ~ 본 소스는 대한민국 저작권 법에 의해 보호를 받는 저작물 이므로
+  ~ 저작권자의 허락 없이 무단 전재와 무단 복제를 엄금 합니다.
+  ~
+  -->
+
+
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <LinearLayout
+        android:id="@+id/main_layout"
+        android:layout_width="460dp"
+        android:layout_height="wrap_content"
+        android:background="@android:color/transparent"
+        android:gravity="center"
+        >
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="640dp"
+            android:layout_height="420dp"
+            android:background="@drawable/alert_dialog_bg">
+
+            <ImageView
+                android:id="@+id/alertIcon"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:layout_marginTop="66dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/icon_question_mark_80px"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/alertText"
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                android:layout_marginStart="40dp"
+                android:layout_marginTop="28dp"
+                android:layout_marginEnd="40dp"
+                android:gravity="center"
+                android:lineSpacingExtra="12sp"
+                android:maxLines="3"
+                android:textColor="@color/white"
+                android:textSize="26sp"
+                app:layout_constraintTop_toBottomOf="@id/alertIcon"
+                tools:text="This is sample text.\nYou can type longer."
+                tools:textColor="@color/white" />
+
+
+            <LinearLayout
+                android:id="@+id/buttonLayout"
+                android:layout_width="360dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="80dp"
+                android:layout_marginEnd="80dp"
+                android:orientation="horizontal"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/alertText">
+
+                <Button
+                    android:id="@+id/negative_button"
+                    android:layout_width="220dp"
+                    android:layout_height="72dp"
+                    android:layout_marginStart="10dp"
+                    android:layout_marginEnd="10dp"
+                    android:layout_weight="1"
+                    android:textColor="@color/white"
+                    android:background="@drawable/btn_gray_bg"
+                    android:textSize="26sp"
+                    android:visibility="gone"
+                    tools:text="NO"
+                    tools:ignore="ButtonStyle" />
+
+                <Button
+                    android:id="@+id/positive_button"
+                    android:layout_width="220dp"
+                    android:layout_height="72dp"
+                    android:layout_marginStart="10dp"
+                    android:layout_marginEnd="10dp"
+                    android:layout_weight="1"
+                    android:textColor="@color/white"
+                    android:background="@drawable/btn_red_bg"
+                    android:textSize="26sp"
+                    tools:text="YES"
+                    tools:ignore="ButtonStyle" />
+            </LinearLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </LinearLayout>
+</layout>

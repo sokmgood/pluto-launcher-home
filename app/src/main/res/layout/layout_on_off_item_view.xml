@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Copyright (c) 2022-2024 PLUTO.CO,LTD. All rights reserved.
+  ~
+  ~ This source code is protected by Republic of Korea and International copyright laws.
+  ~ Reproduction and distribution of the source code without written permission of
+  ~ the person who wro is prohibited.
+  ~
+  ~ 본 소스는 대한민국 저작권 법에 의해 보호를 받는 저작물 이므로
+  ~ 저작권자의 허락 없이 무단 전재와 무단 복제를 엄금 합니다.
+  ~
+  -->
+
+
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/number"
+            style="@style/NumberText"
+            tools:text="1"/>
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/item"
+            style="@style/BooleanText"
+            android:layout_marginStart="6dp"
+            android:gravity="center"
+            android:textSize="24sp"
+            android:textColor="@color/white"
+            tools:text="ON"/>
+
+    </LinearLayout>
+</layout>

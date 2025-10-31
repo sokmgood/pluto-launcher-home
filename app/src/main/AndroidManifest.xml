@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Copyright (c) 2024 PLUTO.CO,LTD. All rights reserved.
+  ~
+  ~ This source code is protected by Republic of Korea and International copyright laws.
+  ~ Reproduction and distribution of the source code without written permission of
+  ~ the person who wro is prohibited.
+  ~
+  ~ 본 소스는 대한민국 저작권 법에 의해 보호를 받는 저작물 이므로
+  ~ 저작권자의 허락 없이 무단 전재와 무단 복제를 엄금 합니다.
+  ~
+  -->
+
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:sharedUserMaxSdkVersion="32"
+    android:sharedUserId="android.uid.system"
+    tools:targetApi="tiramisu">
+<!--    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />-->
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+
+    <uses-permission
+        android:name="android.permission.REBOOT"
+        tools:ignore="ProtectedPermissions" />
+    <uses-permission android:name="android.permission.WRITE_SETTINGS"
+        tools:ignore="ProtectedPermissions" />
+    <uses-permission android:name="android.permission.SET_WALLPAPER" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission
+        android:name="android.permission.BIND_ACCESSIBILITY_SERVICE"
+        tools:ignore="ProtectedPermissions" />
+    <uses-permission
+        android:name="android.permission.SET_TIME"
+        tools:ignore="ProtectedPermissions" />
+    <uses-permission android:name="android.permission.SET_TIME_ZONE"/>
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        tools:ignore="ScopedStorage" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO"
+        tools:ignore="PhotoAndVideoPolicy,SelectedPhotoAccess" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.USE_FULL_SCREEN_INTENT" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+<!--    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC"/>-->
+<!--    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_PHONE_CALL"/>-->
+<!--    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE" />-->
+<!--    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CAMERA" />-->
+    <uses-permission android:name="android.permission.MANAGE_OWN_CALLS"/>
+    <uses-permission android:name="android.permission.USE_SIP" />
+    <uses-permission android:name="android.permission.WRITE_SECURE_SETTINGS"
+        tools:ignore="ProtectedPermissions" />
+
+    <uses-feature android:glEsVersion="0x00020000" android:required="false" />
+
+    <permission android:name="com.pluto.hn.home.permission.SOUND_SERVICE"
+        android:label="Pluto.SoundService"
+        android:protectionLevel="normal" />
+
+    <application
+        android:name="com.pluto.hn.home.LauncherApp"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.LobbyLauncher"
+        android:screenOrientation="portrait"
+        android:usesCleartextTraffic="true"
+        android:enableOnBackInvokedCallback="true"
+        tools:targetApi="tiramisu">
+        <activity
+            android:name="com.pluto.hn.home.Lobby2Activity"
+            android:launchMode="singleTop"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <action android:name="android.intent.action.KEY_DOWN_EVENT"/>
+                <action android:name="android.action.alert.ALERT_TYPE_EMERGENCY_GUARD_CALL"/>
+                <action android:name="android.intent.action.MOTION_DETECTED"/>
+                <category android:name="android.intent.category.HOME" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+<!--        <activity-->
+<!--            android:name="com.pluto.hn.home.LobbyActivity"-->
+<!--            android:launchMode="singleTop"-->
+<!--            android:exported="true">-->
+<!--            <intent-filter>-->
+<!--                <action android:name="android.intent.action.MAIN" />-->
+<!--                <action android:name="android.intent.action.KEY_DOWN_EVENT"/>-->
+<!--                <action android:name="android.action.alert.ALERT_TYPE_EMERGENCY_GUARD_CALL"/>-->
+<!--                <action android:name="android.intent.action.MOTION_DETECTED"/>-->
+<!--                <category android:name="android.intent.category.HOME" />-->
+<!--                <category android:name="android.intent.category.DEFAULT" />-->
+<!--                <category android:name="android.intent.category.LAUNCHER" />-->
+<!--            </intent-filter>-->
+<!--        </activity>-->
+        <receiver
+            android:name="com.pluto.hn.home.BootCompletedReceiver"
+            android:enabled="true"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+            </intent-filter>
+        </receiver>
+        <activity
+            android:name="com.pluto.hn.home.ScreenSaverActivity"
+            android:theme="@style/Theme.NoAnimTheme"
+            android:exported="true"
+            android:launchMode="singleTop">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.pluto.hn.home.EmergencyAlertActivity"
+            android:exported="true"
+            android:launchMode="singleTop">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".BlackActivity"
+            android:theme="@style/FadeTheme"
+            android:exported="false" />
+        <service
+            android:name="com.pluto.hn.home.service.AudioService"
+            android:enabled="true"
+            android:exported="true"
+            android:permission="com.pluto.hn.home.permission.SOUND_SERVICE"/>
+        <service
+            android:name="com.pluto.hn.home.service.CallStackService"
+            android:enabled="true"
+            android:exported="false"
+            android:foregroundServiceType="phoneCall"/>
+        <service
+            android:name="com.pluto.hn.home.service.ComplexWsService"
+            android:enabled="true"
+            android:exported="false"
+            android:foregroundServiceType="dataSync"/>
+        <service
+            android:name="com.pluto.hn.home.service.SensorService"
+            android:enabled="true"
+            android:exported="false" />
+        <service
+            android:name="com.pluto.hn.home.service.BLEService"
+            android:enabled="true"
+            android:exported="false"/>
+        <service
+            android:name="com.pluto.hn.home.service.LogcatBgService"
+            android:enabled="true"
+            android:exported="false"/>
+
+        <!-- mandatory to start the service -->
+        <service
+            android:name="com.pluto.h323.stack.H323StackService"
+            android:enabled="true"
+            android:exported="true"
+            android:foregroundServiceType="phoneCall"
+            android:permission="com.pluto.h323.stack.H323_STACK_SERVICE"/>
+
+        <service android:name="com.pluto.pjsip2.stack.SipStackService"
+            android:enabled="true"
+            android:exported="true"
+            android:foregroundServiceType="phoneCall|microphone|camera"
+            android:permission="com.pluto.pjsip.stack.permission.MANAGE_CALLS" />
+    </application>
+
+</manifest>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="720dp"
+        android:layout_height="110dp">
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/content"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginStart="60dp"
+            android:textSize="32sp"
+            android:textColor="@color/surface_dark"
+            app:layout_constraintStart_toStartOf="parent"
+            tools:text="시간 표시"/>
+        
+        <com.pluto.hn.home.settings.SwitchButton
+            android:id="@+id/onoff_switch"
+            android:layout_width="136dp"
+            android:layout_height="60dp"
+            android:layout_marginEnd="60dp"
+            android:background="@drawable/off"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

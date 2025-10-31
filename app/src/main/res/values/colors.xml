@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Copyright (c) 2022-2024 PLUTO.CO,LTD. All rights reserved.
+  ~
+  ~ This source code is protected by Republic of Korea and International copyright laws.
+  ~ Reproduction and distribution of the source code without written permission of
+  ~ the person who wro is prohibited.
+  ~
+  ~ 본 소스는 대한민국 저작권 법에 의해 보호를 받는 저작물 이므로
+  ~ 저작권자의 허락 없이 무단 전재와 무단 복제를 엄금 합니다.
+  ~
+  -->
+
+
+<resources>
+    <color name="colorBackground">#626262</color>
+    <color name="black_80p">#cc000000</color>
+    <color name="black_60p">#99000000</color>
+    <color name="gray_70p">#B2646464</color>
+
+    <color name="amber_400">#ffca28</color>
+    <color name="back_color">#4F452525</color>
+    <color name="back_color2">#9F222222</color>
+    <color name="black">#FF000000</color>
+    <color name="black_gray">#FF1f2123</color>
+    <color name="black_glass">#65303030</color>
+    <color name="black_glass2">#C5101010</color>
+    <color name="white_glass">#95ffffff</color>
+    <color name="blue_gray">#607D8B</color> <!-- primary color -->
+    <color name="blue_gray_50">#eceff1</color>
+    <color name="blue_gray_350">#8eacbb</color>
+    <color name="blue_gray_400">#78909c</color>
+    <color name="blue_gray_850">#34515e</color>
+        <color name="blue_gray_dark">#455A64</color> <!-- dark primary color -->
+    <color name="blue_gray_dark_2">#C0455A64</color> <!-- dark primary color -->
+    <color name="blue_gray_light">#CFD8DC</color> <!-- light primary color -->
+    <color name="blue_gray_light_2">#C0CFD8DC</color> <!-- light primary color -->
+    <color name="blue_violet">#8A2BE2</color>
+    <color name="bright_sun">#FEE134</color>
+    <color name="cyan_100">#b2ebf2</color>
+    <color name="cyan_300">#4dd0e1</color>
+    <color name="cyan_400">#26c6da</color>
+    <color name="dark_gray">#4a4a4a</color> <!-- secondary text -->
+    <color name="dark_green">#8BC34A</color> <!-- accent color -->
+    <color name="dark_slate_blue">#483D8B</color>
+    <color name="dark_slate_gray">#1C2833</color>
+    <color name="fav_back">#DCFFFB</color>
+    <color name="gray_50">#fafafa</color>
+    <color name="gray_100">#f5f5f5</color>
+    <color name="gray_200">#eeeeee</color>
+    <color name="gray_400">#bdbdbd</color>
+    <color name="holo_purple_dark">#C71585</color>
+    <color name="holo_purple_light">#DA70D6</color>
+    <color name="khaki_dark">#FFBDB76B</color>
+    <color name="lemon_chiffon">#FFFACD</color>
+    <color name="light_gray">#BDBDBD</color> <!-- divider color -->
+    <color name="light_off">#FF455A64</color>
+    <color name="light_orange">#FF7433</color>
+    <color name="lime_green">#32CD32</color>
+    <color name="light_green">#81d5b1</color>
+    <color name="maya_blue">#73c2fb</color>
+    <color name="navigation_back_color">#eceff1</color>
+    <color name="pale_violet_red">#DB7093</color>
+    <color name="pale_golden_rod">#EEE8AA</color>
+    <color name="progress_track">#FF455A64</color>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="royal_blue">#4169E1</color>
+    <color name="red">#FF0000</color>
+    <color name="sandy_brown">#F4A460</color>
+    <color name="teal_50">#E0F7FA</color>
+    <color name="teal_100">#B2EBF2</color>
+    <color name="teal_200">#03DAC5</color>
+    <color name="teal_300">#4DD0E1</color>
+    <color name="teal_400">#26a69a</color>
+    <color name="teal_500">#009688</color>
+    <color name="teal_600">#00897b</color>
+    <color name="teal_700">#018786</color>
+    <color name="teal_800">#00838F</color>
+    <color name="teal_900">#006064</color>
+    <color name="thistle">#D8BFD8</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="white_gray">#FFE0E0E0</color>
+    <color name="yellow">#FFFFFF00</color>
+
+    <color name="background_dark">#90000000</color>
+    <color name="surface_dark">#333333</color>
+    <color name="primary_dark">#224072</color>
+    <color name="secondary_dark">#455A64</color>
+    <color name="on_background_dark">#455A64</color>
+    <color name="on_surface_dark">#B2EBF2</color>
+    <color name="on_primary_dark">#ffffff</color>
+    <color name="on_secondary_dark">#ffffff</color>
+    <color name="on_background_accent_dark">#FF7433</color>
+    <color name="on_surface_accent_dark">#FF7433</color>
+    <color name="on_primary_accent_dark">#FF7433</color>
+    <color name="on_secondary_accent_dark">#FF7433</color>
+
+    <color name="fragment_background">#f8fafc</color>
+</resources>

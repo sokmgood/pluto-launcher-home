@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Copyright (c) 2022-2024 PLUTO.CO,LTD. All rights reserved.
+  ~
+  ~ This source code is protected by Republic of Korea and International copyright laws.
+  ~ Reproduction and distribution of the source code without written permission of
+  ~ the person who wro is prohibited.
+  ~
+  ~ 본 소스는 대한민국 저작권 법에 의해 보호를 받는 저작물 이므로
+  ~ 저작권자의 허락 없이 무단 전재와 무단 복제를 엄금 합니다.
+  ~
+  -->
+
+
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:context="com.pluto.hn.home.fragment_legacy.MainFragment">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/root_layout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        tools:layout_width="480dp"
+        tools:layout_marginTop="56dp">
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/call_test_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textColor="@android:color/white"
+            android:textSize="16sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/date"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:textAlignment="center"
+            android:textColor="@color/white"
+            android:textSize="22sp"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="2022년 10월 28일 금요일"/>
+
+        <LinearLayout
+            android:id="@+id/time_layout"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginTop="15dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintTop_toBottomOf="@+id/date">
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/time"
+                android:layout_width="202dp"
+                android:layout_height="85dp"
+                android:gravity="center_horizontal|bottom"
+                android:textAlignment="gravity"
+                android:textColor="@color/white"
+                android:textSize="74sp"
+                tools:text="12:59"/>
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/ap"
+                android:layout_width="wrap_content"
+                android:layout_height="85dp"
+                android:layout_marginStart="12dp"
+                android:paddingBottom="8dp"
+                android:gravity="center_horizontal|bottom"
+                android:textAlignment="gravity"
+                android:textColor="@color/white"
+                android:fontFamily="@font/nanum_gothic"
+                android:textSize="40sp"
+                tools:text="PM"/>
+        </LinearLayout>
+        <LinearLayout
+            android:id="@+id/weather_layout"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintTop_toBottomOf="@+id/time_layout">
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/weather_icon"
+                android:layout_width="76dp"
+                android:layout_height="76dp"
+                android:src="@drawable/weather_cloud_sun_120px"
+                android:scaleType="fitCenter"
+                app:layout_constraintTop_toBottomOf="@+id/time"
+                app:layout_constraintStart_toStartOf="parent"/>
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/current_temp"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_marginStart="12dp"
+                android:textSize="40sp"
+                android:textColor="@color/white"
+                android:paddingBottom="17dp"
+                android:gravity="end|bottom"
+                android:text="-.-\℃"
+                tools:text="-18.0\℃"/>
+
+            <LinearLayout
+                android:id="@+id/temp_layout"
+                android:orientation="horizontal"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_marginStart="12dp"
+                android:paddingBottom="18dp"
+                android:visibility="gone"
+                android:gravity="end|bottom">
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/max_temp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:textSize="22sp"
+                    android:text="--\u00B0"
+                    android:gravity="end|bottom"
+                    android:textColor="#c6c6ce"
+                    tools:text="-10\u00B0"/>
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="3dp"
+                    android:layout_marginEnd="3dp"
+                    android:textSize="22sp"
+                    android:textColor="#c6c6ce"
+                    android:gravity="end|bottom"
+                    android:text="/"/>
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/min_temp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:textSize="22sp"
+                    android:text="--\u00B0"
+                    android:gravity="end|bottom"
+                    android:textColor="#c6c6ce"
+                    tools:text="-18\u00B0"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <ViewFlipper
+            android:id="@+id/view_flipper"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginTop="23dp"
+            android:paddingStart="24dp"
+            android:paddingEnd="24dp"
+            app:layout_constraintTop_toBottomOf="@+id/weather_layout"
+            app:layout_constraintBottom_toBottomOf="parent">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recycler_view"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@android:color/transparent"/>
+
+            <com.pluto.hn.home.widget.AnnouncementLayout
+                android:id="@+id/announce_layout"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"/>
+
+        </ViewFlipper>
+
+
+        <com.pluto.hn.home.widget.BottomWidget
+            android:id="@+id/bottom_widget"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:topVisible="false"
+            app:item4Visible="false"
+            app:item6Visible="false"
+            app:layout_constraintBottom_toBottomOf="parent"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

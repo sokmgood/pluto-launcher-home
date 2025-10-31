@@ -1,0 +1,22 @@
+{
+  "header": {
+    "protocolVer": "v1.1.1",
+    "messageFlag": "NORMAL",
+    "payloadType": "JSON",
+    "functionID": "LobbyIOUserReq",
+    "sourceID": "0000000000000000",
+    "destinationID": "0000999900010002",
+    "transactionID": "fb8b702e-16ac-4413-9df8-524dc4353440",
+    "accessToken": "f61fc57b-5de5-4ba9-89be-521020979d72"
+  },
+  "resultCode": "OK",
+  "data": {
+    "donghoPwd": [
+      {
+        "dongho": "01010101",
+        "ioPwd": "1111"
+      }
+    ],
+    "dataFlag": "0"
+  }
+}

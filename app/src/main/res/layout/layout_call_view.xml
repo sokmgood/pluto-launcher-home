@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Copyright (c) 2022-2024 PLUTO.CO,LTD. All rights reserved.
+  ~
+  ~ This source code is protected by Republic of Korea and International copyright laws.
+  ~ Reproduction and distribution of the source code without written permission of
+  ~ the person who wro is prohibited.
+  ~
+  ~ 본 소스는 대한민국 저작권 법에 의해 보호를 받는 저작물 이므로
+  ~ 저작권자의 허락 없이 무단 전재와 무단 복제를 엄금 합니다.
+  ~
+  -->
+
+
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/call_bg"
+        tools:context=".launcher/DialingFragment"
+        tools:layout_width="480dp">
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/call_icon"
+            android:layout_width="126dp"
+            android:layout_height="126dp"
+            android:layout_marginTop="98dp"
+            android:src="@drawable/icon_call_126px"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/call_label"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:gravity="center"
+            android:textColor="#3f3f4b"
+            android:textSize="30sp"
+            android:text="세대 호출 중 입니다"
+            app:layout_constraintTop_toBottomOf="@+id/call_icon"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/building_number"
+            android:layout_width="384dp"
+            android:layout_height="104dp"
+            android:layout_marginTop="29dp"
+            android:background="@drawable/call_text_bg"
+            android:textSize="60sp"
+            android:fontFamily="@font/nanum_gothic_bold"
+            android:gravity="center"
+            app:layout_constraintTop_toBottomOf="@+id/call_label"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            tools:text="101동"/>
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/unit_number"
+            android:layout_width="384dp"
+            android:layout_height="104dp"
+            android:layout_marginTop="24dp"
+            android:background="@drawable/call_text_bg"
+            android:textSize="60sp"
+            android:fontFamily="@font/nanum_gothic_bold"
+            android:gravity="center"
+            app:layout_constraintTop_toBottomOf="@+id/building_number"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            tools:text="1901동"
+            tools:visibility="gone"/>
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/security_img"
+            android:layout_width="228dp"
+            android:layout_height="228dp"
+            android:layout_marginTop="29dp"
+            android:background="@drawable/call_text_bg"
+            android:src="@drawable/icon_security_184px"
+            app:layout_constraintTop_toBottomOf="@+id/call_label"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/local_camera_container"
+            android:visibility="gone"
+            android:layout_width="1dp"
+            android:layout_height="1dp"
+            android:layout_marginEnd="12dp"
+            android:layout_marginTop="12dp"
+            app:cardElevation="10dp"
+            app:cardCornerRadius="12dp"
+            app:cardBackgroundColor="#252529"
+            app:layout_constraintTop_toBottomOf="@+id/unit_number"
+            app:layout_constraintEnd_toEndOf="parent"
+            tools:visibility="visible">
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/cover_image2"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:background="#252529"
+                android:layout_gravity="center"
+                android:src="@drawable/icon_no_camera_160px"
+                android:scaleType="fitCenter" />
+
+        </androidx.cardview.widget.CardView>
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="@color/black_60p"
+            android:gravity="end|center_vertical"
+            android:paddingEnd="6dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent">
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:drawableStart="@drawable/icon_cancel_32px"
+                android:drawablePadding="4dp"
+                android:text="호출 취소"
+                android:textSize="20sp"
+                android:textColor="@color/white"/>
+
+        </LinearLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

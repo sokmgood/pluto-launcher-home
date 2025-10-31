@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Copyright (c) 2022-2024 PLUTO.CO,LTD. All rights reserved.
+  ~
+  ~ This source code is protected by Republic of Korea and International copyright laws.
+  ~ Reproduction and distribution of the source code without written permission of
+  ~ the person who wro is prohibited.
+  ~
+  ~ 본 소스는 대한민국 저작권 법에 의해 보호를 받는 저작물 이므로
+  ~ 저작권자의 허락 없이 무단 전재와 무단 복제를 엄금 합니다.
+  ~
+  -->
+
+
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        tools:context=".launcher/DialingFragment">
+
+        <LinearLayout
+            android:id="@+id/layout1"
+            android:orientation="horizontal"
+            android:layout_width="441dp"
+            android:layout_height="104dp"
+            android:paddingStart="33dp"
+            android:paddingEnd="33dp"
+            android:layout_marginTop="98dp"
+            android:layout_marginStart="20dp"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent">
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/input_dong"
+                android:layout_width="312dp"
+                android:layout_height="match_parent"
+                android:paddingEnd="24dp"
+                android:paddingTop="19dp"
+                android:paddingBottom="16dp"
+                tools:text="12345"
+                android:textSize="60sp"
+                android:gravity="end|center_vertical"
+                android:fontFamily="@font/nanum_gothic_bold"
+                android:textColor="#70707c"
+                android:textAlignment="gravity"
+                android:inputType="number"
+                android:background="@drawable/dial_edit_text_bg"
+                android:textIsSelectable="false"
+                android:cursorVisible="false" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="16dp"
+                android:textSize="60sp"
+                android:textAlignment="center"
+                android:fontFamily="@font/nanum_gothic_bold"
+                android:text="동"
+                android:textColor="@android:color/white"
+                android:layout_weight="0.8" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="441dp"
+            android:layout_height="104dp"
+            android:paddingStart="33dp"
+            android:paddingEnd="33dp"
+            android:layout_marginTop="24dp"
+            android:layout_marginStart="20dp"
+            app:layout_constraintTop_toBottomOf="@+id/layout1"
+            app:layout_constraintStart_toStartOf="parent">
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/input_ho"
+                android:layout_width="312dp"
+                android:layout_height="match_parent"
+                android:paddingEnd="24dp"
+                android:paddingTop="19dp"
+                android:paddingBottom="16dp"
+                tools:text="12345"
+                android:textSize="60sp"
+                android:gravity="end|center_vertical"
+                android:fontFamily="@font/nanum_gothic_bold"
+                android:textColor="#70707c"
+                android:textAlignment="gravity"
+                android:inputType="number"
+                android:background="@drawable/dial_edit_text_bg"
+                android:textIsSelectable="false"
+                android:cursorVisible="true" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="16dp"
+                android:textSize="60sp"
+                android:textAlignment="center"
+                android:fontFamily="@font/nanum_gothic_bold"
+                android:text="호"
+                android:textColor="@android:color/white"
+                android:layout_weight="0.8" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="432dp"
+            android:layout_height="305dp"
+            android:layout_marginBottom="68dp"
+            android:padding="24dp"
+            android:background="@drawable/main_menu_item_bg"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent">
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="26sp"
+                android:textColor="@color/white"
+                android:text="세대 호출 안내"
+                android:gravity="center"/>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="2dp"
+                android:layout_marginTop="16dp"
+                android:background="#c6c6ce"/>
+
+            <LinearLayout
+                android:orientation="horizontal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp">
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    style="@style/InformationInlineText"
+                    android:text="\u2022 세대 번호 입력"/>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:orientation="horizontal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp">
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    style="@style/InformationInlineText"
+                    android:text="\u2022 통화: 키패드 "/>
+                <ImageView
+                    style="@style/IconBell"
+                    tools:ignore="contentDescription"/>
+                <androidx.appcompat.widget.AppCompatTextView
+                    style="@style/InformationInlineText"
+                    android:text=" 터치"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:orientation="horizontal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp">
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    style="@style/InformationInlineText"
+                    android:text="\u2022 동/호변경: 키패드 "/>
+
+                <ImageView
+                    style="@style/IconConfirm"
+                    tools:ignore="contentDescription"/>
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    style="@style/InformationInlineText"
+                    android:text=" 터치"/>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:orientation="horizontal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingStart="6dp"
+                android:layout_marginTop="20dp">
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    style="@style/InformationInlineText"
+                    android:textSize="16sp"
+                    android:textColor="#c6c6ce"
+                    android:text="* 번호 삭제: 키패드 "/>
+                <ImageView
+                    style="@style/IconGuard"
+                    tools:ignore="contentDescription"/>
+                <androidx.appcompat.widget.AppCompatTextView
+                    style="@style/InformationInlineText"
+                    android:textSize="16sp"
+                    android:textColor="#c6c6ce"
+                    android:text=" 터치"/>
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

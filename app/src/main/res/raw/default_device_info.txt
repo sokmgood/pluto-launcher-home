@@ -1,0 +1,341 @@
+{
+  "header": {
+    "protocolVer": "v1.1.1",
+    "messageFlag": "NORMAL",
+    "payloadType": "JSON",
+    "functionID": "DeviceListInfoReq",
+    "sourceID": "0000000000000000",
+    "destinationID": "0000010101010001",
+    "transactionID": "12f6aea5-2d57-4c81-8d7e-a5bcfda3c895",
+    "accessToken": "94e89ec4-4dd0-42c0-973f-f6abc349cd77"
+  },
+  "resultCode": "OK",
+  "data": {
+    "deviceTypeList": [
+      "light",
+      "gasValve",
+      "thermostat",
+      "ventilation",
+      "elecConsumption",
+      "aircon",
+      "curtain",
+      "batchBreaker",
+      "cooktop",
+      "indoorAir"
+    ],
+    "light": [
+      {
+        "subGroupID": "1",
+        "roomID": "1",
+        "subDevice": [
+          {
+            "subIdx": "1",
+            "subName": "거실 전등 1",
+            "subType": "ONFF"
+          },
+          {
+            "subIdx": "2",
+            "subName": "거실 전등 2",
+            "subType": "DIMMING"
+          }
+        ]
+      },
+      {
+        "subGroupID": "2",
+        "roomID": "2",
+        "subDevice": [
+          {
+            "subIdx": "1",
+            "subName": "안방 전등 1",
+            "subType": "ONFF"
+          }
+        ]
+      },
+      {
+        "subGroupID": "3",
+        "roomID": "3",
+        "subDevice": [
+          {
+            "subIdx": "1",
+            "subName": "전등 방 1",
+            "subType": "ONFF"
+          }
+        ]
+      },
+      {
+        "subGroupID": "4",
+        "roomID": "4",
+        "subDevice": [
+          {
+            "subIdx": "1",
+            "subName": "전등 방 2",
+            "subType": "ONFF"
+          }
+        ]
+      },
+      {
+        "subGroupID": "10",
+        "roomID": "10",
+        "subDevice": [
+          {
+            "subIdx": "1",
+            "subName": "전등 주방",
+            "subType": "ONFF"
+          }
+        ]
+      }
+    ],
+    "gasValve": [
+      {
+        "subGroupID": "1",
+        "subDevice": [
+          {
+            "subIdx": "1",
+            "subName": "주방가스밸브"
+          }
+        ]
+      }
+    ],
+    "thermostat": [
+      {
+        "subGroupID": "1",
+        "roomID": "1",
+        "subDevice": [
+          {
+            "subIdx": "1",
+            "subName": "난방 - 거실"
+          }
+        ]
+      },
+      {
+        "subGroupID": "2",
+        "roomID": "2",
+        "subDevice": [
+          {
+            "subIdx": "1",
+            "subName": "난방 - 안방"
+          }
+        ]
+      },
+      {
+        "subGroupID": "2",
+        "roomID": "3",
+        "subDevice": [
+          {
+            "subIdx": "2",
+            "subName": "난방 - 방 1"
+          }
+        ]
+      },
+      {
+        "subGroupID": "2",
+        "roomID": "4",
+        "subDevice": [
+          {
+            "subIdx": "3",
+            "subName": "난방 - 방 2"
+          }
+        ]
+      },
+      {
+        "subGroupID": "3",
+        "roomID": "10",
+        "subDevice": [
+          {
+            "subIdx": "1",
+            "subName": "난방 - 주방"
+          }
+        ]
+      }
+    ],
+    "ventilation": [
+      {
+        "subGroupID": "1",
+        "subDevice": [
+          {
+            "subIdx": "1",
+            "subName": "환기 - 거실"
+          },
+          {
+            "subIdx": "2",
+            "subName": "환기 - 주방"
+          }
+        ]
+      }
+    ],
+    "elecConsumption": [
+      {
+        "subGroupID": "1",
+        "roomID": "1",
+        "subDevice": [
+          {
+            "subIdx": "1",
+            "subName": "대기전력콘센트 - 거실 1"
+          },
+          {
+            "subIdx": "2",
+            "subName": "대기전력콘센트 - 거실 2"
+          }
+        ]
+      },
+      {
+        "subGroupID": "2",
+        "roomID": "2",
+        "subDevice": [
+          {
+            "subIdx": "1",
+            "subName": "대기전력콘센트 - 안방"
+          }
+        ]
+      },
+      {
+        "subGroupID": "2",
+        "roomID": "3",
+        "subDevice": [
+          {
+            "subIdx": "2",
+            "subName": "대기전력콘센트 - 방 1"
+          }
+        ]
+      },
+      {
+        "subGroupID": "2",
+        "roomID": "4",
+        "subDevice": [
+          {
+            "subIdx": "3",
+            "subName": "대기전력콘센트 - 방 2"
+          }
+        ]
+      },
+      {
+        "subGroupID": "3",
+        "roomID": "10",
+        "subDevice": [
+          {
+            "subIdx": "1",
+            "subName": "대기전력콘센트 - 주방"
+          }
+        ]
+      }
+    ],
+    "aircon": [
+      {
+        "subGroupID": "1",
+        "roomID": "1",
+        "subDevice": [
+          {
+            "subIdx": "1",
+            "subName": "시스템에어컨 - 거실"
+          }
+        ]
+      },
+      {
+        "subGroupID": "2",
+        "roomID": "2",
+        "subDevice": [
+          {
+            "subIdx": "1",
+            "subName": "시스템에어컨 - 안방"
+          }
+        ]
+      },
+      {
+        "subGroupID": "2",
+        "roomID": "3",
+        "subDevice": [
+          {
+            "subIdx": "2",
+            "subName": "시스템에어컨 - 방 1"
+          }
+        ]
+      },
+      {
+        "subGroupID": "2",
+        "roomID": "4",
+        "subDevice": [
+          {
+            "subIdx": "3",
+            "subName": "시스템에어컨 - 방 2"
+          }
+        ]
+      },
+      {
+        "subGroupID": "2",
+        "roomID": "10",
+        "subDevice": [
+          {
+            "subIdx": "9",
+            "subName": "시스템에어컨 - 주방"
+          }
+        ]
+      }
+    ],
+    "curtain": [
+      {
+        "subGroupID": "1",
+        "roomID": "1",
+        "subDevice": [
+          {
+            "subIdx": "1",
+            "subName": "전동커튼 - 거실"
+          }
+        ]
+      },
+      {
+        "subGroupID": "2",
+        "roomID": "2",
+        "subDevice": [
+          {
+            "subIdx": "1",
+            "subName": "전동커튼 - 안방"
+          }
+        ]
+      }
+    ],
+    "batchBreaker": [
+      {
+        "subGroupID": "0",
+        "subDevice": [
+          {
+            "subIdx": "1",
+            "subName": "일괄차단기"
+          }
+        ]
+      }
+    ],
+    "cooktop": [
+      {
+        "subGroupID": "1",
+        "subDevice": [
+          {
+            "subIdx": "1",
+            "subName": "쿡탑 (4구)"
+          }
+        ]
+      }
+    ],
+    "indoorAir": [
+      {
+        "subGroupID": "0",
+        "roomID": "1",
+        "subDevice": [
+          {
+            "subIdx": "1",
+            "subName": "실내공기질센서_0_1"
+          }
+        ]
+      },
+      {
+        "subGroupID": "0",
+        "roomID": "10",
+        "subDevice": [
+          {
+            "subIdx": "2",
+            "subName": "실내공기질센서_0_2"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "header": {
+    "protocolVer": "v1.1.1",
+    "messageFlag": "NORMAL",
+    "payloadType": "JSON",
+    "functionID": "LobbyIOUserReq",
+    "sourceID": "0000000000000000",
+    "destinationID": "0000999900010002",
+    "transactionID": "c6bca004-9057-4624-b867-afc58f527f1f",
+    "accessToken": "f61fc57b-5de5-4ba9-89be-521020979d72"
+  },
+  "resultCode": "OK",
+  "data": {
+    "donghoCard": [
+      {
+        "dongho": "01010101",
+        "cardNo": [
+          "8a3e660b",
+          "A939A045",
+          "E609E502"
+        ]
+      }
+    ],
+    "dataFlag": "0"
+  }
+}

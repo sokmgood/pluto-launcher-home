@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#EAEDEF"
+        tools:context=".settings.SettingsBaseFragment"
+        tools:layout_marginTop="70dp">
+        
+        <androidx.appcompat.widget.AppCompatImageButton
+            android:id="@+id/back_button"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_marginStart="40dp"
+            android:layout_marginEnd="40dp"
+            android:src="@drawable/back_icon"
+            android:background="#EAEDEF"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"/>
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/fragment_title"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:textSize="32sp"
+            android:textColor="@color/surface_dark"
+            android:gravity="center"
+            android:textAlignment="gravity"
+            android:layout_marginEnd="50dp"
+            android:background="#EAEDEF"
+            app:layout_constraintTop_toTopOf="@+id/back_button"
+            app:layout_constraintBottom_toBottomOf="@+id/back_button"
+            app:layout_constraintStart_toEndOf="@+id/back_button"
+            app:layout_constraintEnd_toEndOf="parent"
+            tools:text="로비폰 설정"/>
+
+        <androidx.fragment.app.FragmentContainerView
+            android:id="@+id/settings_fragment_container"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:background="#EAEDEF"
+            app:layout_constraintTop_toBottomOf="@+id/fragment_title"
+            app:layout_constraintBottom_toBottomOf="parent"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

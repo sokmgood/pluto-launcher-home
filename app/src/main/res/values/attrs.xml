@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Copyright (c) 2022-2024 PLUTO.CO,LTD. All rights reserved.
+  ~
+  ~ This source code is protected by Republic of Korea and International copyright laws.
+  ~ Reproduction and distribution of the source code without written permission of
+  ~ the person who wro is prohibited.
+  ~
+  ~ 본 소스는 대한민국 저작권 법에 의해 보호를 받는 저작물 이므로
+  ~ 저작권자의 허락 없이 무단 전재와 무단 복제를 엄금 합니다.
+  ~
+  -->
+
+
+<resources>
+    <declare-styleable name="NumberedTextItem">
+        <attr name="numberText" format="string|reference" />
+        <attr name="itemText" format="string|reference"/>
+    </declare-styleable>
+    <declare-styleable name="LayoutDigitButton">
+        <attr name="digit" format="string|reference" />
+        <attr name="imageSource" format="string|reference" />
+    </declare-styleable>
+    <declare-styleable name="LayoutMainIconText">
+        <attr name="mainButtonIcon" format="string|reference" />
+        <attr name="mainButtonText" format="string|reference" />
+        <attr name="mainButtonTextSize" format="string|reference" />
+        <attr name="mainOrientation" format="string|reference" />
+    </declare-styleable>
+    <declare-styleable name="InputTextItem">
+        <attr name="numberText"/>
+        <attr name="itemText"/>
+        <attr name="android:inputType"/>
+    </declare-styleable>
+    <declare-styleable name="VolumeSliderItem">
+        <attr name="plusNumber" format="string|reference"/>
+        <attr name="minusNumber" format="string|reference"/>
+    </declare-styleable>
+    <declare-styleable name="BrightnessSliderItem">
+        <attr name="plusNumber"/>
+        <attr name="minusNumber"/>
+    </declare-styleable>
+    <declare-styleable name="SwitchTextItem">
+        <attr name="numberText"/>
+        <attr name="itemText"/>
+    </declare-styleable>
+    <declare-styleable name="OnOffTextItem">
+        <attr name="numberText"/>
+        <attr name="itemText"/>
+    </declare-styleable>
+    <declare-styleable name="BottomWidget">
+        <attr name="topVisible" format="boolean"/>
+        <attr name="item1Visible" format="boolean"/>
+        <attr name="item2Visible" format="boolean"/>
+        <attr name="item3Visible" format="boolean"/>
+        <attr name="item4Visible" format="boolean"/>
+        <attr name="item5Visible" format="boolean"/>
+        <attr name="item6Visible" format="boolean"/>
+    </declare-styleable>
+
+    <declare-styleable name="RipplePulseWidget">
+        <attr name="rippleColor" format="color" />
+        <attr name="rippleType" format="enum">
+            <enum name="fill" value="0" />
+            <enum name="stroke" value="1" />
+        </attr>
+        <attr name="startRadius" format="dimension" />
+        <attr name="endRadius" format="dimension" />
+        <attr name="duration" format="integer" />
+        <attr name="strokeWidth" format="dimension" />
+        <attr name="animationCount" format="integer" />
+    </declare-styleable>
+</resources>

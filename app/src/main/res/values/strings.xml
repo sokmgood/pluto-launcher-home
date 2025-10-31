@@ -1,0 +1,108 @@
+<!--
+  ~ Copyright (c) 2022-2024 PLUTO.CO,LTD. All rights reserved.
+  ~
+  ~ This source code is protected by Republic of Korea and International copyright laws.
+  ~ Reproduction and distribution of the source code without written permission of
+  ~ the person who wro is prohibited.
+  ~
+  ~ 본 소스는 대한민국 저작권 법에 의해 보호를 받는 저작물 이므로
+  ~ 저작권자의 허락 없이 무단 전재와 무단 복제를 엄금 합니다.
+  ~
+  -->
+
+
+<resources>
+    <string name="app_name">Gayo Launcher</string>
+    <string name="dong">동</string>
+    <string name="ho">호</string>
+    <string name="ans_ok">확인</string>
+    <string name="one" translatable="false">1</string>
+    <string name="two" translatable="false">2</string>
+    <string name="three" translatable="false">3</string>
+    <string name="four" translatable="false">4</string>
+    <string name="five" translatable="false">5</string>
+    <string name="six" translatable="false">6</string>
+    <string name="seven" translatable="false">7</string>
+    <string name="eight" translatable="false">8</string>
+    <string name="nine" translatable="false">9</string>
+    <string name="zero" translatable="false">0</string>
+    <string name="pound" translatable="false">#</string>
+    <string name="asterisk" translatable="false">*</string>
+
+    <string name="presentation_title" translatable="false">GAYO</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="phrase_main_tip">비밀번호를 입력해주세요</string>
+    <string name="call_office">관리사무소 호출</string>
+    <string name="call_security">경비실 호출</string>
+    <string name="call_resident">세대 호출</string>
+    <string name="entrance_qr">QR/바코드\n출입</string>
+    <string name="phrase_door_is_opening">GAYO가 문을 엽니다.</string>
+    <string name="phrase_call_connected_to_office">
+          <font color="#439bff">관리사무소</font>와\n연결 되었습니다.
+    </string>
+    <string name="phrase_wait">잠시만 기다려 주세요.\n </string>
+    <string name="wait_barcode_sensing">우측 상단 카메라에 인식해 주세요</string>
+    <string name="phrase_talk">말씀해 주세요.</string>
+    <string name="cancel_call">호출 취소</string>
+    <string name="retry_calling_resident">다시 호출하시려면\n세대 호출을 다시 이용해 주세요.</string>
+    <string name="retry_calling_security">다시 호출 하시려면 경비실 호출을\n다시 이용해 주세요.</string>
+    <string name="retry_calling_office">다시 호출하시려면 관리사무실\n호출을 다시 이용해 주세요.</string>
+
+    <string name="settings_lobby">로비폰 설정</string>
+    <string name="settings_menu_tip">설정할 목록을 선택하여 설정하세요.</string>
+    <string name="settings_1_network">네트워크 설정</string>
+    <string name="settings_2_usage">사용 용도 설정</string>
+    <string name="settings_3_sound">소리 설정</string>
+    <string name="settings_4_screen">화면 설정</string>
+    <string name="settings_5_system">시스템 설정</string>
+    <string name="settings_6_password">비밀번호 / RF Card 설정</string>
+    <string name="settings_7_update">업데이트 및 초기화</string>
+    <string name="settings_8_communication">네트워크 통신 방식 설정</string>
+    <string name="settings_9_wifi">WIFI 설정</string>
+    <string name="settings_10_dooropenusage">자동문열림 설정</string>
+
+    <string name="settings_system_menu_1">I/O 설정</string>
+    <string name="settings_system_menu_2">SLEEP 시간 설정</string>
+    <string name="settings_system_menu_3">근접센서 설정</string>
+    <string name="settings_system_menu_4">엘리베이터 호출 설정</string>
+    <string name="settings_system_menu_5">문열림 시간 설정</string>
+    <string name="settings_system_menu_6">QR 스캐너 설정</string>
+    <string name="settings_system_menu_7">블루투스 설정</string>
+    <string name="settings_system_menu_8">출입이력조회</string>
+    <string name="settings_system_menu_9">PING 테스트</string>
+    <string name="settings_system_menu_A">데이터 관리</string>
+    <string name="settings_system_menu_B">카메라 설정</string>
+    <string name="settings_system_menu_C">택배 알림 설정</string>
+    <string name="settings_system_menu_D">USB 설정 업로드</string>
+    <string name="settings_system_menu_E">이사 모드 설정</string>
+
+    <string name="settings_passwd_menu_1">관리자 비밀번호 설정</string>
+    <string name="settings_passwd_menu_2">공용(문열림) 비밀번호 설정</string>
+    <string name="settings_passwd_menu_3">마스터 비밀번호 변경</string>
+    <string name="settings_passwd_menu_4">RF Card / 비밀번호 설정</string>
+
+    <string name="video_call_failed">영상 통화 시작 실패</string>
+    <string name="video_call_started">영상 통화 시작</string>
+    <string name="call_ended">통화 종료</string>
+    <string name="get_call_info_failed">통화 정보 가져오기 실패</string>
+    <string name="call_disconnected">통화가 종료되었습니다.</string>
+    <string name="call_connected">통화가 연결되었습니다.</string>
+    <string name="already_in_call">이미 통화 중 입니다.</string>
+    <string name="not_current_call_agent">현재 통화 에이전트가 아닙니다. 무시합니다.</string>
+    <string name="call_hangup_failed">통화 종료 실패: %s</string>
+    <string name="call_timeout">호출 시간 초과. 통화가 종료되었습니다.</string>
+    <string name="call_incoming">수신 통화</string>
+    <string name="call_calling">발신 통화</string>
+    <string name="call_connecting">통화 연결 중</string>
+    <string name="call_early">통화 초기 상태</string>
+    <string name="call_confirmed">통화가 연결되었습니다.</string>
+    <string name="no_active_call">종료할 통화가 없습니다</string>
+    <string name="call_answer_failed">통화 연결에 실패했습니다.</string>
+
+    <string name="close_message_box">닫기</string>
+
+    <string name="emergency_colored_text">
+          <font color="#FF0000">화재 신호</font>가 \n감지 되어 안전을\n 위해 공동 현관문을 개방 합니다.
+    </string>
+</resources>

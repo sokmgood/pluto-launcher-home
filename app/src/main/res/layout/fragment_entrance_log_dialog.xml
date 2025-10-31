@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:theme="@style/AlertDialogTheme"
+        android:background="@android:color/transparent"
+        android:gravity="center"
+        tools:context=".settings.EntranceLogDialog">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="720dp"
+            android:layout_height="733dp"
+            android:background="@color/white">
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/title_label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="50dp"
+                android:layout_marginTop="50dp"
+                android:textSize="36sp"
+                android:textStyle="bold"
+                android:textColor="@color/surface_dark"
+                android:gravity="center"
+                android:text="출입이력 조회"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toStartOf="parent"/>
+
+            <androidx.appcompat.widget.AppCompatImageButton
+                android:id="@+id/close_button"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:layout_marginTop="50dp"
+                android:layout_marginEnd="50dp"
+                android:src="@drawable/d_close_button_b"
+                android:background="@android:color/transparent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"/>
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/content1_label"
+                android:layout_width="wrap_content"
+                android:layout_height="80dp"
+                android:layout_marginStart="60dp"
+                android:layout_marginTop="143dp"
+                android:textSize="32sp"
+                android:textColor="@color/dark_gray"
+                android:gravity="center"
+                android:text="동/호 정보"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toStartOf="parent"/>
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/content2_label"
+                android:layout_width="wrap_content"
+                android:layout_height="80dp"
+                android:layout_marginStart="60dp"
+                android:layout_marginTop="40dp"
+                android:textSize="32sp"
+                android:textColor="@color/dark_gray"
+                android:gravity="center"
+                android:text="출입일시"
+                app:layout_constraintTop_toBottomOf="@+id/content1_label"
+                app:layout_constraintStart_toStartOf="parent"/>
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/content3_label"
+                android:layout_width="wrap_content"
+                android:layout_height="80dp"
+                android:layout_marginStart="60dp"
+                android:layout_marginTop="40dp"
+                android:textSize="32sp"
+                android:textColor="@color/dark_gray"
+                android:gravity="center"
+                android:text="출입방식"
+                app:layout_constraintTop_toBottomOf="@+id/content2_label"
+                app:layout_constraintStart_toStartOf="parent"/>
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/content4_label"
+                android:layout_width="wrap_content"
+                android:layout_height="80dp"
+                android:layout_marginStart="60dp"
+                android:layout_marginTop="40dp"
+                android:textSize="32sp"
+                android:textColor="@color/dark_gray"
+                android:gravity="center"
+                android:text="스냅샷"
+                android:visibility="gone"
+                app:layout_constraintTop_toBottomOf="@+id/content3_label"
+                app:layout_constraintStart_toStartOf="parent"/>
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/address_info"
+                android:layout_width="448dp"
+                android:layout_height="80dp"
+                android:layout_marginEnd="50dp"
+                android:layout_marginTop="143dp"
+                android:textSize="40sp"
+                android:textStyle="bold"
+                android:textColor="@color/surface_dark"
+                android:gravity="center"
+                android:background="@drawable/shape_rect_rounded_light"
+                tools:text="105 동 1104호 1라인"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"/>
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/datetime_info"
+                android:layout_width="448dp"
+                android:layout_height="80dp"
+                android:layout_marginEnd="50dp"
+                android:layout_marginTop="40dp"
+                android:textSize="35sp"
+                android:textStyle="bold"
+                android:textColor="@color/surface_dark"
+                android:gravity="center"
+                android:background="@drawable/shape_rect_rounded_light"
+                tools:text="2024-04-28 11:00:15"
+                app:layout_constraintTop_toBottomOf="@+id/address_info"
+                app:layout_constraintEnd_toEndOf="parent"/>
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/method_info"
+                android:layout_width="448dp"
+                android:layout_height="80dp"
+                android:layout_marginEnd="50dp"
+                android:layout_marginTop="40dp"
+                android:textSize="35sp"
+                android:textStyle="bold"
+                android:textColor="@color/surface_dark"
+                android:gravity="center"
+                android:background="@drawable/shape_rect_rounded_light"
+                tools:text="블루투스"
+                app:layout_constraintTop_toBottomOf="@+id/datetime_info"
+                app:layout_constraintEnd_toEndOf="parent"/>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/snapshot_view"
+                android:layout_width="448dp"
+                android:layout_height="80dp"
+                android:layout_marginEnd="50dp"
+                android:layout_marginTop="40dp"
+                android:textSize="35sp"
+                android:textStyle="bold"
+                android:textColor="@color/surface_dark"
+                android:gravity="center"
+                android:visibility="gone"
+                android:background="@drawable/shape_rect_rounded_light"
+                android:text="스냅샷 보기"
+                app:layout_constraintTop_toBottomOf="@+id/method_info"
+                app:layout_constraintEnd_toEndOf="parent"/>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/print_button"
+                android:layout_width="match_parent"
+                android:layout_height="100dp"
+                android:textColor="@color/white"
+                android:textSize="45sp"
+                android:gravity="center"
+                android:background="#42D8AF"
+                android:text="닫기"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"/>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        
+    </LinearLayout>
+</layout>

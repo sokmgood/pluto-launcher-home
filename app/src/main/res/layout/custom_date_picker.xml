@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ Copyright (c) 2024 PLUTO.CO,LTD. All rights reserved.
+  ~
+  ~ This source code is protected by Republic of Korea and International copyright laws.
+  ~ Reproduction and distribution of the source code without written permission of
+  ~ PLUTO. CO, LTD. is prohibited.
+  ~
+  ~ 본 소스는 대한민국 저작권 법에 의해 보호를 받는 저작물 이므로
+  ~ PLUTO. CO, LTD.의 허락 없이 무단 전재와 무단 복제를 엄금 합니다.
+  ~
+  -->
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+<LinearLayout
+    android:theme="@style/AlertDialogTheme"
+    android:id="@+id/main_layout"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:background="@android:color/transparent"
+    android:layout_gravity="center"
+    android:orientation="vertical"
+    android:gravity="center">
+    <DatePicker
+            android:id="@+id/datepicker"
+        android:layout_gravity="center"
+            android:layout_width="500dp"
+            android:layout_height="wrap_content" />
+    <LinearLayout
+        android:theme="@style/AlertDialogTheme"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@android:color/transparent"
+        android:layout_gravity="center"
+        android:orientation="horizontal"
+        android:gravity="center">
+    <Button
+        android:id="@+id/btn_cancel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/black_80p"
+        android:text="취소" />
+    <Button
+        android:id="@+id/btn_ok"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/black_80p"
+        android:text="확인" />
+    </LinearLayout>
+</LinearLayout>
+</layout>

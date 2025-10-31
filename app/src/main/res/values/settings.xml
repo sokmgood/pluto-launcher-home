@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Copyright (c) 2022-2024 PLUTO.CO,LTD. All rights reserved.
+  ~
+  ~ This source code is protected by Republic of Korea and International copyright laws.
+  ~ Reproduction and distribution of the source code without written permission of
+  ~ the person who wro is prohibited.
+  ~
+  ~ 본 소스는 대한민국 저작권 법에 의해 보호를 받는 저작물 이므로
+  ~ 저작권자의 허락 없이 무단 전재와 무단 복제를 엄금 합니다.
+  ~
+  -->
+
+
+<resources>
+    <integer-array name="brightness_step_values">
+        <item>240</item>
+        <item>200</item>
+        <item>180</item>
+        <item>160</item>
+        <item>140</item>
+        <item>120</item>
+        <item>100</item>
+        <item>80</item>
+        <item>40</item>
+        <item>5</item>
+    </integer-array>
+
+    <integer-array name="screen_off_values">
+        <item>15000</item>
+        <item>30000</item>
+        <item>60000</item>
+        <item>180000</item>
+        <item>300000</item>
+        <item>2147483647</item>
+    </integer-array>
+
+    <integer-array name="door_open_duration">
+        <item>1000</item>
+        <item>3000</item>
+        <item>5000</item>
+        <item>10000</item>
+        <item>15000</item>
+        <item>2147483647</item>
+    </integer-array>
+
+    <integer-array name="lobby_type">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+    </integer-array>
+</resources>

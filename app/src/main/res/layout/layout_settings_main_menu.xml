@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Copyright (c) 2024 PLUTO.CO,LTD. All rights reserved.
+  ~
+  ~ This source code is protected by Republic of Korea and International copyright laws.
+  ~ Reproduction and distribution of the source code without written permission of
+  ~ the person who wro is prohibited.
+  ~
+  ~ 본 소스는 대한민국 저작권 법에 의해 보호를 받는 저작물 이므로
+  ~ 저작권자의 허락 없이 무단 전재와 무단 복제를 엄금 합니다.
+  ~
+  -->
+
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/menu_main"
+        android:layout_width="match_parent"
+        android:layout_height="108dp"
+        android:layout_margin="5dp"
+        android:clickable="true"
+        android:background="@drawable/shape_ripple_rect"
+        tools:layout_width="710dp">
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/menu_icon"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_marginStart="50dp"
+            android:clickable="false"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            tools:src="@drawable/menu_icon_1"/>
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/menu_text"
+            android:layout_width="0dp"
+            android:layout_marginStart="44dp"
+            android:layout_height="match_parent"
+            android:textSize="31sp"
+            android:textColor="#101010"
+            android:clickable="false"
+            android:textAlignment="gravity"
+            android:gravity="start|center_vertical"
+            app:layout_constraintStart_toEndOf="@+id/menu_icon"
+            app:layout_constraintEnd_toStartOf="@+id/menu_go"
+            tools:text="@string/settings_6_password"/>
+
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/menu_go"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_marginEnd="10dp"
+            android:src="@drawable/next_icon"
+            android:scaleType="fitCenter"
+            android:clickable="false"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

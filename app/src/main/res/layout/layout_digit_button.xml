@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <FrameLayout
+        android:id="@+id/inner_layout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clickable="false"
+        android:background="@color/white">
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/number"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:textColor="@color/surface_dark"
+            android:textSize="50sp"
+            android:textAlignment="gravity"
+            android:gravity="center"
+            android:fontFamily="@font/pretendard_regular"
+            android:background="@color/white"
+            android:visibility="visible"
+            tools:text="1" />
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/image"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="center"
+            android:gravity="center"
+            android:src="@drawable/icon_backspace_48"
+            android:background="@color/white"
+            android:visibility="gone"
+            tools:text="1" />
+    </FrameLayout>
+</layout>

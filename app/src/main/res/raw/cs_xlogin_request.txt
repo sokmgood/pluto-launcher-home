@@ -1,0 +1,229 @@
+{
+  "header": {
+    "protocolVer": "v1.1.1",
+    "messageFlag": "NORMAL",
+    "payloadType": "JSON",
+    "functionID": "LoginReq",
+    "sourceID": "0000000000000000",
+    "destinationID": "0000999900010002",
+    "transactionID": "fc847655-786f-4a31-9493-564b273baf2d",
+    "accessToken": "92e4e8d1-8876-4a5f-84fe-4df19c5dbe7f"
+  },
+  "resultCode": "OK",
+  "accessToken": "f61fc57b-5de5-4ba9-89be-521020979d72",
+  "data": {
+    "addressInfo": {
+      "localServerIP": "192.168.0.248",
+      "localServerPort": 9577,
+      "sipServerIP": "192.168.0.248",
+      "sipServerPort": 8580,
+      "complexGwServerIP": "192.168.0.248",
+      "complexGwServerPort": 8020,
+      "complexApiServerIP": "192.168.0.248",
+      "complexApiServerPort": 3000,
+      "securityServerIP": "...",
+      "securityServerPort": 0,
+      "guardPhoneIP": "10.101.1.31",
+      "guardPhonePort": "0",
+      "guardPhoneMngOfficeIP": "000.000.000.000",
+      "guardPhoneMngOfficePort": "0"
+    },
+    "contentsUseURL": {
+      "notice": 0
+    },
+    "midiVolume": {
+      "emergency": 0,
+      "normal": 0
+    },
+    "basicInfo": {
+      "ipAddress": "10.101.1.20",
+      "subnet": "255.255.0.0",
+      "gateway": "10.101.0.254",
+      "dns": "0.0.0.0",
+      "ftpID": "daesungSFTP",
+      "ftpPwd": "Th4hjerUKD454DSPHC7d"
+    },
+    "initInfoFile": {
+      "path": "sftp://192.168.0.10",
+      "fileName": "",
+      "encoding": 0
+    },
+    "volume": [
+      {
+        "section": "WALLPAD_WALLPAD",
+        "ANA0": 3,
+        "ANA1": 4,
+        "SIN": 5,
+        "SOUT": 6,
+        "ROUT": 7,
+        "NR": 8,
+        "AGC": 9
+      },
+      {
+        "section": "GUARDROOM_WALLPAD",
+        "ANA0": 4,
+        "ANA1": 5,
+        "SIN": 6,
+        "SOUT": 7,
+        "ROUT": 8,
+        "NR": 9,
+        "AGC": 0
+      },
+      {
+        "section": "LOBBYPHONE_WALLPAD",
+        "ANA0": 0,
+        "ANA1": 0,
+        "SIN": 0,
+        "SOUT": 0,
+        "ROUT": 0,
+        "NR": 0,
+        "AGC": 0
+      },
+      {
+        "section": "DEVICE_SUBPHONE",
+        "ANA0": 0,
+        "ANA1": 0,
+        "SIN": 0,
+        "SOUT": 0,
+        "ROUT": 0,
+        "NR": 0,
+        "AGC": 0
+      },
+      {
+        "section": "GUARDROOM_SUBPHONE",
+        "ANA0": 0,
+        "ANA1": 0,
+        "SIN": 0,
+        "SOUT": 0,
+        "ROUT": 0,
+        "NR": 0,
+        "AGC": 0
+      },
+      {
+        "section": "LOBBYPHONE_SUBPHONE",
+        "ANA0": 0,
+        "ANA1": 0,
+        "SIN": 0,
+        "SOUT": 0,
+        "ROUT": 0,
+        "NR": 0,
+        "AGC": 0
+      },
+      {
+        "section": "FRONTDOOR_WALLPAD",
+        "ANA0": 0,
+        "ANA1": 0,
+        "SIN": 0,
+        "SOUT": 0,
+        "ROUT": 0,
+        "NR": 0,
+        "AGC": 0
+      },
+      {
+        "section": "EXTERNAL_WALLPAD",
+        "ANA0": 0,
+        "ANA1": 0,
+        "SIN": 0,
+        "SOUT": 0,
+        "ROUT": 0,
+        "NR": 0,
+        "AGC": 0
+      },
+      {
+        "section": "INTERNAL_WALLPAD",
+        "ANA0": 0,
+        "ANA1": 0,
+        "SIN": 0,
+        "SOUT": 0,
+        "ROUT": 0,
+        "NR": 0,
+        "AGC": 0
+      },
+      {
+        "section": "DIGSUBPHONE_WALLPAD",
+        "ANA0": 0,
+        "ANA1": 0,
+        "SIN": 0,
+        "SOUT": 0,
+        "ROUT": 0,
+        "NR": 0,
+        "AGC": 0
+      },
+      {
+        "section": "REMOTECTRL_WALLPAD",
+        "ANA0": 0,
+        "ANA1": 0,
+        "SIN": 0,
+        "SOUT": 0,
+        "ROUT": 0,
+        "NR": 0,
+        "AGC": 0
+      },
+      {
+        "section": "FRONTDOOR_DIGSUBPHONE",
+        "ANA0": 0,
+        "ANA1": 0,
+        "SIN": 0,
+        "SOUT": 0,
+        "ROUT": 0,
+        "NR": 0,
+        "AGC": 0
+      },
+      {
+        "section": "GUARDROOM_GUARDROOM",
+        "ANA0": 0,
+        "ANA1": 0,
+        "SIN": 0,
+        "SOUT": 0,
+        "ROUT": 0,
+        "NR": 0,
+        "AGC": 0
+      },
+      {
+        "section": "INTERNAL_DIGSUBPHONE",
+        "ANA0": 0,
+        "ANA1": 0,
+        "SIN": 0,
+        "SOUT": 0,
+        "ROUT": 0,
+        "NR": 0,
+        "AGC": 0
+      },
+      {
+        "section": "INTERNAL_REMOTECTRL",
+        "ANA0": 0,
+        "ANA1": 0,
+        "SIN": 0,
+        "SOUT": 0,
+        "ROUT": 0,
+        "NR": 0,
+        "AGC": 0
+      },
+      {
+        "section": "DIGSUBPHONE_DIGSUBPHONE",
+        "ANA0": 0,
+        "ANA1": 0,
+        "SIN": 0,
+        "SOUT": 0,
+        "ROUT": 0,
+        "NR": 0,
+        "AGC": 0
+      },
+      {
+        "section": "DIGSUBPHONE_REMOTECTRL",
+        "ANA0": 0,
+        "ANA1": 0,
+        "SIN": 0,
+        "SOUT": 0,
+        "ROUT": 0,
+        "NR": 0,
+        "AGC": 0
+      }
+    ],
+    "alias": {
+      "lobbyPhoneContact": "Format Undefined",
+      "guardPhoneContact": "Format Undefined",
+      "guardPhoneMngOfficeContact": "Format Undefined"
+    }
+  }
+}

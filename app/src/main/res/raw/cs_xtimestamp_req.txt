@@ -1,0 +1,16 @@
+{
+	"header" : {
+		"protocolVer": "v1.1.1",
+		"messageFlag": "NORMAL",
+		"payloadType": "JSON",
+		"functionID": "TimestampReq",
+		"sourceID": "1111010110040001",
+		"destinationID": "0000000000000001",
+		"transactionID": "20220608121212",
+		"accessToken": "6fee0f11-9c5e-4340-845c-34e6b5e6dd3b"
+	},
+	"resultCode": "OK",
+	"data": {
+		"timestamp": "20011231120000"
+	}
+}

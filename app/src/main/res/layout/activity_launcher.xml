@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Copyright (c) 2022-2024 PLUTO.CO,LTD. All rights reserved.
+  ~
+  ~ This source code is protected by Republic of Korea and International copyright laws.
+  ~ Reproduction and distribution of the source code without written permission of
+  ~ the person who wro is prohibited.
+  ~
+  ~ 본 소스는 대한민국 저작권 법에 의해 보호를 받는 저작물 이므로
+  ~ 저작권자의 허락 없이 무단 전재와 무단 복제를 엄금 합니다.
+  ~
+  -->
+
+
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:context="com.pluto.hn.home.LobbyActivity">
+
+    <androidx.coordinatorlayout.widget.CoordinatorLayout
+        android:id="@+id/coordinator_layout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/main_layout"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginStart="80dp"
+            android:layout_marginEnd="80dp">
+
+            <com.pluto.hn.home.widget.StatusBarWidget
+                android:id="@+id/status_bar"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                android:layout_marginStart="40dp"
+                android:layout_marginEnd="40dp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent"/>
+
+            <ViewFlipper
+                android:id="@+id/view_flipper"
+                android:layout_width="480dp"
+                android:layout_height="0dp"
+                android:background="@drawable/shape_rect_rounded_action_big"
+                app:layout_constraintStart_toStartOf="@+id/status_bar"
+                app:layout_constraintTop_toBottomOf="@+id/status_bar"
+                app:layout_constraintBottom_toBottomOf="parent">
+
+                <FrameLayout
+                    android:id="@+id/fragment_replace"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@android:color/transparent" />
+                <FrameLayout
+                    android:id="@+id/fragment_dial"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"/>
+            </ViewFlipper>
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="480dp"
+                android:layout_height="0dp"
+                app:layout_constraintEnd_toEndOf="@+id/status_bar"
+                app:layout_constraintTop_toBottomOf="@+id/status_bar"
+                app:layout_constraintBottom_toBottomOf="parent"
+                tools:background="@color/black_60p">
+
+                <com.pluto.hn.home.fragment_legacy.LayoutDialPad
+                    android:layout_width="480dp"
+                    android:layout_height="0dp"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent"/>
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+</layout>

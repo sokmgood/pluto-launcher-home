@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--
+  ~ Copyright (c) 2022-2024 PLUTO.CO,LTD. All rights reserved.
+  ~
+  ~ This source code is protected by Republic of Korea and International copyright laws.
+  ~ Reproduction and distribution of the source code without written permission of
+  ~ the person who wro is prohibited.
+  ~
+  ~ 본 소스는 대한민국 저작권 법에 의해 보호를 받는 저작물 이므로
+  ~ 저작권자의 허락 없이 무단 전재와 무단 복제를 엄금 합니다.
+  ~
+  -->
+
+
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <RelativeLayout
+        android:id="@+id/main_layout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="640dp"
+            android:layout_height="420dp"
+            android:layout_centerInParent="true"
+            android:background="@drawable/alert_dialog_bg2">
+
+            <ImageView
+                android:id="@+id/icon"
+                android:layout_width="100dp"
+                android:layout_height="80dp"
+                android:layout_marginTop="66dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/icon_wallpad_update_80px"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/content"
+                android:layout_marginStart="40dp"
+                android:layout_marginEnd="40dp"
+                android:layout_marginTop="28dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/white"
+                android:textSize="26sp"
+                android:gravity="center"
+                android:fontFamily="@font/nanum_gothic_bold"
+                android:lineSpacingExtra="12sp"
+                android:maxLines="3"
+                app:layout_constraintTop_toBottomOf="@id/icon"
+                tools:textColor="@color/white"
+                android:text="새로운 버전이 있습니다.\n업데이트 하시겠습니까?" />
+
+
+                <LinearLayout
+                    android:id="@+id/buttonLayout"
+                    android:orientation="horizontal"
+                    android:layout_width="560dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="80dp"
+                    android:layout_marginEnd="80dp"
+                    android:gravity="center"
+                    app:layout_constraintTop_toBottomOf="@+id/content"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent">
+
+                    <androidx.appcompat.widget.AppCompatButton
+                        android:id="@+id/negative_button"
+                        android:layout_width="220dp"
+                        android:layout_height="72dp"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginEnd="10dp"
+                        android:textSize="26sp"
+                        android:textStyle="bold"
+                        android:textColor="#ffffff"
+                        android:text="취소"
+                        android:background="@drawable/btn_gray_bg" />
+
+                    <androidx.appcompat.widget.AppCompatButton
+                        android:id="@+id/positive_button"
+                        android:layout_width="220dp"
+                        android:layout_height="72dp"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginEnd="10dp"
+                        android:textStyle="bold"
+                        android:textSize="26sp"
+                        android:textColor="#ffffff"
+                        android:text="@string/ans_ok"
+                        android:background="@drawable/btn_red_bg" />
+                </LinearLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </RelativeLayout>
+</layout>

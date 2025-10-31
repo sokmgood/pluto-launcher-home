@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Copyright (c) 2022-2024 PLUTO.CO,LTD. All rights reserved.
+  ~
+  ~ This source code is protected by Republic of Korea and International copyright laws.
+  ~ Reproduction and distribution of the source code without written permission of
+  ~ the person who wro is prohibited.
+  ~
+  ~ 본 소스는 대한민국 저작권 법에 의해 보호를 받는 저작물 이므로
+  ~ 저작권자의 허락 없이 무단 전재와 무단 복제를 엄금 합니다.
+  ~
+  -->
+
+
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <LinearLayout
+        android:theme="@style/AlertDialogTheme"
+        android:id="@+id/main_layout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@android:color/transparent"
+        android:gravity="center"
+        tools:context="com.pluto.hn.home.EmergencyAlertActivity">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="680dp"
+            android:layout_height="1100dp"
+            android:background="@drawable/pluto_common_dialog_bg">
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/image_view"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:layout_marginTop="40dp"
+                android:layout_marginStart="580dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/d_close_button_b"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent" />
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/image_view2"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_marginTop="40dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/emergency_icon_1"
+                app:layout_constraintTop_toBottomOf="@+id/image_view"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/image_view3"
+                android:layout_width="277dp"
+                android:layout_height="230dp"
+                android:layout_marginTop="70dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/emergency_icon"
+                app:layout_constraintTop_toBottomOf="@+id/image_view2"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent" />
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/primary_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="70dp"
+                android:textColor="@color/black"
+                android:scaleType="fitCenter"
+                android:textSize="55sp"
+                android:text = "공동현관문개방"
+                android:gravity="center"
+                android:lineSpacingExtra="3sp"
+                android:maxLines="4"
+                android:fontFamily="@font/nanum_gothic_bold"
+                app:layout_constraintTop_toBottomOf="@+id/image_view3"
+                tools:text="공동현관문 개방" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/secondary_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="70dp"
+                android:textColor="@color/black"
+                android:scaleType="fitCenter"
+                android:textSize="55sp"
+                android:text = "@string/emergency_colored_text"
+                android:gravity="center"
+                android:lineSpacingExtra="3sp"
+                android:maxLines="4"
+                android:fontFamily="@font/nanum_gothic_bold"
+                app:layout_constraintTop_toBottomOf="@+id/primary_text"
+                />
+
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/image_view4"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_marginBottom="140dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/emergency_icon_1"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                />
+
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </LinearLayout>
+</layout>

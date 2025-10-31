@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        tools:context=".settings.SettingsSystemEntranceLogFragment">
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/label_period"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="#4a4a4a"
+            android:textSize="32sp"
+            android:gravity="center_vertical"
+            android:text="기간 설정"
+            android:layout_marginStart="70dp"
+            android:layout_marginTop="50dp"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"/>
+        
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/starting_date"
+            android:layout_width="340dp"
+            android:layout_height="90dp"
+            android:layout_marginStart="40dp"
+            android:layout_marginTop="15dp"
+            android:paddingStart="20dp"
+            android:background="@drawable/shape_rect_rounded_light"
+            android:drawableStart="@drawable/calendar_14_icon_1"
+            android:textColor="@color/black"
+            android:textSize="35sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/label_period"
+            tools:text="2024-05-28"/>
+        
+        <androidx.appcompat.widget.AppCompatTextView
+            android:layout_width="wrap_content"
+            android:layout_height="90dp"
+            android:text="~"
+            android:textSize="32sp"
+            android:textColor="@color/surface_dark"
+            android:layout_marginStart="10dp"
+            android:layout_marginEnd="10dp"
+            app:layout_constraintStart_toEndOf="@+id/starting_date"
+            app:layout_constraintTop_toTopOf="@+id/starting_date"/>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/ending_date"
+            android:layout_width="340dp"
+            android:layout_height="90dp"
+            android:layout_marginStart="40dp"
+            android:layout_marginTop="15dp"
+            android:paddingStart="20dp"
+            android:background="@drawable/shape_rect_rounded_light"
+            android:drawableStart="@drawable/calendar_14_icon_1"
+            android:textColor="@color/black"
+            android:textSize="35sp"
+            app:layout_constraintStart_toEndOf="@+id/starting_date"
+            app:layout_constraintTop_toBottomOf="@+id/label_period"
+            tools:text="2024-05-28"/>
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/label_search"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#4a4a4a"
+            android:textSize="32sp"
+            android:gravity="center_vertical"
+            android:text="검색 동,호 입력"
+            app:layout_constraintTop_toTopOf="@+id/address_input"
+            app:layout_constraintBottom_toBottomOf="@+id/address_input"
+            app:layout_constraintStart_toStartOf="@+id/label_period"/>
+
+        <androidx.appcompat.widget.AppCompatEditText
+            android:id="@+id/address_dong"
+            android:layout_width="200dp"
+            android:layout_height="90dp"
+            android:layout_marginTop="30dp"
+            android:layout_marginEnd="40dp"
+            android:gravity="center"
+            android:textSize="32sp"
+            android:inputType="number"
+            android:hint="세대 동 입력"
+            android:background="@drawable/shape_rect_rounded_light"
+            app:layout_constraintTop_toBottomOf="@+id/starting_date"
+            app:layout_constraintEnd_toStartOf="@+id/address_input"/>
+        <androidx.appcompat.widget.AppCompatEditText
+            android:id="@+id/address_input"
+            android:layout_width="200dp"
+            android:layout_height="90dp"
+            android:layout_marginTop="30dp"
+            android:layout_marginEnd="40dp"
+            android:gravity="center"
+            android:textSize="32sp"
+            android:inputType="number"
+            android:hint="세대 호 입력"
+            android:background="@drawable/shape_rect_rounded_light"
+            app:layout_constraintTop_toBottomOf="@+id/ending_date"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/label_history"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:textColor="#4a4a4a"
+            android:textSize="32sp"
+            android:gravity="center_vertical"
+            android:text="출입 이력"
+            app:layout_constraintTop_toBottomOf="@+id/address_input"
+            app:layout_constraintStart_toStartOf="@+id/label_period"/>
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/label_method"
+            android:layout_width="240dp"
+            android:layout_height="60dp"
+            android:layout_marginTop="15dp"
+            android:layout_marginStart="40dp"
+            android:textColor="@color/surface_dark"
+            android:background="@drawable/shape_rect_rounded_light"
+            android:textSize="32sp"
+            android:gravity="center"
+            android:text="출입 방법"
+            app:layout_constraintTop_toBottomOf="@+id/label_history"
+            app:layout_constraintStart_toStartOf="parent"/>
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/label_unit"
+            android:layout_width="240dp"
+            android:layout_height="60dp"
+            android:textColor="@color/surface_dark"
+            android:background="@drawable/shape_rect_rounded_light"
+            android:textSize="32sp"
+            android:gravity="center"
+            android:text="호"
+            app:layout_constraintTop_toTopOf="@+id/label_method"
+            app:layout_constraintStart_toEndOf="@+id/label_method"/>
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/label_date"
+            android:layout_width="240dp"
+            android:layout_height="60dp"
+            android:textColor="@color/surface_dark"
+            android:background="@drawable/shape_rect_rounded_light"
+            android:textSize="32sp"
+            android:gravity="center"
+            android:text="출입일"
+            app:layout_constraintTop_toTopOf="@+id/label_method"
+            app:layout_constraintStart_toEndOf="@+id/label_unit"/>
+        
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recycler_view"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:padding="1dp"
+            android:layout_marginBottom="23dp"
+            android:background="@drawable/shape_rect_rounded_light"
+            app:layout_constraintTop_toBottomOf="@+id/label_method"
+            app:layout_constraintBottom_toTopOf="@+id/print_button"
+            app:layout_constraintStart_toStartOf="@+id/label_method"
+            app:layout_constraintEnd_toEndOf="@+id/label_date"/>
+
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/print_button"
+            android:layout_width="400dp"
+            android:layout_height="100dp"
+            android:layout_marginTop="50dp"
+            android:textColor="@color/white"
+            android:textSize="45sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:background="#42D8AF"
+            android:text="출력 하기"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"/>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/search_button"
+            android:layout_width="400dp"
+            android:layout_height="100dp"
+            android:layout_marginTop="50dp"
+            android:textColor="#42D8AF"
+            android:textSize="45sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:background="@drawable/shape_rect_rounded_green"
+            android:text="조회 하기"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/print_button"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

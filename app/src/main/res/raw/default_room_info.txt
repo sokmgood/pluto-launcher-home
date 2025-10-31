@@ -1,0 +1,72 @@
+{
+  "header": {
+    "protocolVer": "v1.1.1",
+    "messageFlag": "NORMAL",
+    "payloadType": "JSON",
+    "functionID": "RoomInfoReq",
+    "sourceID": "0000000000000000",
+    "destinationID": "0000010101020001",
+    "transactionID": "c0f6b20c-705b-4d7c-bb1e-b6c5d8363eef",
+    "accessToken": "d877ec21-83cc-4d6b-acde-1b1932b22098"
+  },
+  "resultCode": "OK",
+  "data": {
+    "roomList": [
+      {
+        "roomID": 1,
+        "roomName": "거실",
+        "roomAliasName": "거실"
+      },
+      {
+        "roomID": 2,
+        "roomName": "안방",
+        "roomAliasName": "안방"
+      },
+      {
+        "roomID": 3,
+        "roomName": "방1",
+        "roomAliasName": "방1"
+      },
+      {
+        "roomID": 4,
+        "roomName": "방2",
+        "roomAliasName": "방2"
+      },
+      {
+        "roomID": 5,
+        "roomName": "방3",
+        "roomAliasName": "방3"
+      },
+      {
+        "roomID": 6,
+        "roomName": "방4",
+        "roomAliasName": "방4"
+      },
+      {
+        "roomID": 7,
+        "roomName": "방5",
+        "roomAliasName": "방5"
+      },
+      {
+        "roomID": 8,
+        "roomName": "화장실 1",
+        "roomAliasName": "거실 화장실"
+      },
+      {
+        "roomID": 9,
+        "roomName": "화장실 2",
+        "roomAliasName": "안방 화장실"
+      },
+      {
+        "roomID": 10,
+        "roomName": "주방",
+        "roomAliasName": "주방"
+      },
+      {
+        "roomID": 11,
+        "roomName": "부주방",
+        "roomAliasName": "부주방"
+      }
+    ]
+  }
+}
